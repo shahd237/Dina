@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نقل دِينا - لخدمات النقل</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg position-fixed w-100" style="background-color: #06294b;">
+      <div
+        class="container-fluid d-flex justify-content-between align-items-center"
+      >
+        <!-- Logo for MOBILE (Left, always visible) -->
+        <a
+          class="navbar-brand d-lg-none d-flex align-items-center gap-2 me-auto"
+          href="#"
+        >
+           <i class="fa-solid fa-truck" style="color: cornsilk;"></i>
+         
+           
+      
+          <div class="brand-text d-flex flex-column">
+            <span style="color: rgb(107, 33, 33);">دينا للنقل</span>
+            <p style="color: #fff;">لخدمات النقل</p>
+          </div>
+        </a>
+
+        <!-- Menu Button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links + Desktop Logo -->
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarSupportedContent"
+        >
+          <!-- Logo for DESKTOP (right inside navbar) -->
+          <a
+            class="navbar-brand d-none d-lg-flex align-items-center gap-2 ms-auto"
+            href="#"
+          >
+            <span
+              class="nav-logo-icon"
+              aria-hidden="false"
+              title="شاحنة - نقل دِينا"
+            >
+            <i class="fa-solid fa-truck" style="color: cornsilk;"></i>
+            </span>
+            <div class="brand-text d-flex flex-column">
+              <span style="color: rgb(107, 33, 33);"> دينا للنقل</span>
+              <p style="color: #fff;">لخدمات النقل</p>
+            </div>
+          </a>
+
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">من نحن</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">خدماتنا</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">معرض أعمالنا</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link nav-contact-btn" href="#contact">تواصل معنا</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Carousel Section -->
+    <section class="home" id="home">
+      <div
+        id="homeCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+        data-bs-interval="2500"
+      >
+        <div class="carousel-inner">
+          <!-- صورة 1 -->
+          <div class="carousel-item active">
+            <img
+              src="images/17315201784232534jpg.jfif"
+              class="d-block w-100 carousel-img"
+              alt="Furniture Moving"
+              style="height: 144%;"
+            />
+            <div class="carousel-caption">
+              <h2>خدمات نقل الأثاث</h2>
+              <p>نقوم بنقل أثاثكم بأمان وسرعة داخل دبي.</p>
+              <div class="btn-group">
+                <a href="#services" class="btn btn-work">خدمتنا</a>
+                <a href="#contact" class="btn btn-contact">اتصل بنا</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- صورة 2 -->
+          <div class="carousel-item">
+            <img
+              src="images/WhatsApp-Image-2021-03-06-at-17.09.58.jpeg"
+              class="d-block w-100 carousel-img"
+              alt="Moving Service"
+              style="height: 119%;"
+            />
+            <div class="carousel-caption">
+              <h2>نقل سريع وآمن</h2>
+              <p>أفضل طرق النقل مع حماية كاملة للأثاث.</p>
+              <div class="btn-group">
+                <a href="#services" class="btn btn-work">خدمتنا</a>
+                <a href="#contact" class="btn btn-contact">اتصل بنا</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- صورة 3 -->
+          <div class="carousel-item">
+            <img
+              src="images/دينا-التخلص-من-اثاث-القديم-بالرياض-دينا-طش-اثاث-القديم-بالرياض.webp"
+              class="d-block w-100 carousel-img"
+              alt="Old Furniture Removal"
+              style="height: 96%;"
+            />
+            <div class="carousel-caption">
+              <h2>التخلص من الأثاث القديم</h2>
+              <p>نساعدك في التخلص من الأثاث القديم بطريقة منظمة.</p>
+              <div class="btn-group">
+                <a href="#services" class="btn btn-work">خدمتنا</a>
+                <a href="#contact" class="btn btn-contact">اتصل بنا</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+      <div class="container h-100">
+        <div
+          class="row align-items-center g-4 justify-content-center h-100 text-center"
+        >
+          <!-- صورة -->
+          <div class="col-lg-6" data-aos="fade-left">
+            <img
+              src="images/DUM-1.webp"
+              class="img-fluid rounded"
+              alt="Moving Goods"
+            />
+          </div>
+
+          <!-- نصوص -->
+          <div
+            class="col-lg-6 text-white d-flex flex-column justify-content-center align-items-center"
+            data-aos="fade-right"
+          >
+            <h2 class="fw-bold mb-3">دينا تنقيل</h2>
+            <h3 class="mb-3">من نحن</h3>
+            <p class="fs-5 mb-4">
+              نحن شركة متخصصة في خدمات النقل بجميع أنواعها. نمتلك أسطول حديث
+              وفريق مميز لتقديم أفضل جودة وسرعة وأمان كما يتوفر لدينا نقل داخل وخارج جده.
+            </p>
+            <a href="#contact" class="btn btn-book">احجز الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- نجوم متحركة -->
+      <div class="stars">
+        <!-- 20 نجمة -->
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5" data-aos="fade-up">خدماتنا</h2>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+            <div class="service-card p-4 text-center shadow-sm rounded">
+              <img
+                src="images/images (2).jfif"
+                class="img-fluid rounded mb-3 service-img"
+              />
+              <h4 class="fw-bold">نقل أثاث</h4>
+              <p style="color: #000;">نقل آمن وسريع مع تغليف كامل وحماية للممتلكات.</p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="zoom-in"
+            data-aos-delay="150"
+          >
+            <div class="service-card p-4 text-center shadow-sm rounded">
+              <img
+                src="images/images (1).jfif"
+                class="img-fluid rounded mb-3 service-img"
+              />
+              <h4 class="fw-bold">نقل بضائع</h4>
+              <p style="color: #000;">نقل جميع أنواع البضائع بأمان وسرعة عالية.</p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <div class="service-card p-4 text-center shadow-sm rounded">
+              <img
+                src="images/images (2).jfif"
+                class="img-fluid rounded mb-3 service-img"
+              />
+              <h4 class="fw-bold">نقل معدات</h4>
+              <p style="color: #000;">معدات ثقيلة وخفيفة مع فريق متخصص ومجهز بالكامل.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+ <section id="portfolio" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-5">معرض أعمالنا</h2>
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="images/شركه-نقل-عفش-بالرياض.jpg" alt="نقل البضائع">
+          <div class="overlay">
+            <h4>نقل البضائع</h4>
+            <p>خدمة نقل آمنة وفعالة لجميع أنواع البضائع.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="images/دينا-التخلص-من-اثاث-القديم-بالرياض-دينا-طش-اثاث-القديم-بالرياض.webp" alt="نقل الأثاث">
+          <div class="overlay">
+            <h4>نقل الأثاث</h4>
+            <p>نقل أثاث منزلك بأمان واحترافية عالية.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="images/دينا-نقل-عفش-بارخص-الاسعار.jpg" alt="جودة عالية">
+          <div class="overlay">
+            <h4>جودة عالية</h4>
+            <p>معدات حديثة لضمان أعلى جودة في النقل.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="images/images (3).jfif" alt="فريق عمل">
+          <div class="overlay">
+            <h4>فريق عمل محترف</h4>
+            <p>خبرة ومهارة في التعامل مع كل نوعيات النقل.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="images/دينا-نقل-عفش-داخل-وخارج-الرياض.webp" alt="عربيات مجهزة">
+          <div class="overlay">
+            <h4>عربيات مجهزة</h4>
+            <p>سيارات نقل مجهزة لتلبية جميع احتياجاتك.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="portfolio-item">
+          <img src="https://images.pexels.com/photos/373974/pexels-photo-373974.jpeg" alt="سائقين خبرة">
+          <div class="overlay">
+            <h4>سائقين خبرة</h4>
+            <p>سائقين ذوي خبرة كبيرة في النقل الآمن.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-dark text-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4" data-aos="fade-up">تواصل معنا</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <form class="p-4 rounded bg-secondary">
+              <div class="mb-3">
+                <label class="form-label">الاسم</label>
+                <input type="text" class="form-control" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">رقم الموبايل</label>
+                <input type="text" class="form-control" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">الرسالة</label>
+                <textarea class="form-control" rows="4"></textarea>
+              </div>
+              <button class="btn btn-light w-100">إرسال</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-pro py-5 text-light">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h4 class="fw-bold mb-3">نقل دِينا</h4>
+            <p>
+              شركة متخصصة في خدمات النقل بجميع أنواعها، نضمن لك الجودة والسرعة
+              والأمان في كل عملية نقل داخل وخارج جده.
+            </p>
+            <div class="footer-social mt-3">
+              <a href="#" class="me-2"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                  alt="facebook"
+                  width="28"
+              /></a>
+              <a href="#" class="me-2"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+                  alt="twitter"
+                  width="28"
+              /></a>
+              <a href="https://wa.me/966538940568" class="me-2"
+                ><img
+                  src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+                  alt="whatsapp"
+                  width="28"
+              /></a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-3">روابط سريعة</h5>
+            <ul class="list-unstyled">
+              <li><a href="#home" class="footer-link">الرئيسية</a></li>
+              <li><a href="#about" class="footer-link">من نحن</a></li>
+              <li><a href="#services" class="footer-link">الخدمات</a></li>
+              <li><a href="#contact" class="footer-link">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-3">تواصل معنا</h5>
+            <ul class="list-unstyled">
+              <li><a href="tel: +966 53 894 0568" style="text-decoration: none; color: #fff;"><span class="footer-icon">📞</span> +966 53 894 0568</a></li>
+              <li><span class="footer-icon">✉️</span> info@nakl-dina.com</li>
+              <li><span class="footer-icon">📍</span> الرياض، السعودية</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center small">
+          © 2025 جميع الحقوق محفوظة - نقل دِينا
+          <br>
+          <br>
+          تم تصميمه بواسطة <span style="color: red;"><span class="footer-icon">👨‍💻</span> GMT WEB</span>
+        </div>
+      </div>
+    </footer>
+
+  <!-- Fixed Icon Buttons (Bottom Right) -->
+ <div class="fixed-icons">
+  <a href="https://wa.me/966538940568" class="icon call-icon up-down" title="اتصل بنا">
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <a href="https://wa.me/201000000000" class="icon whatsapp-icon up-down" title="واتساب" style="background-color: green;" >
+    <i class="fab fa-whatsapp" style="color: #fff"></i>
+  </a>
+   </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
